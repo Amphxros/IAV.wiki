@@ -5,6 +5,10 @@ El prototipo muestra una demo de comportamientos de movimiento:
 * El Perro tendrá un comportamiento de seguimiento (Seek) al flautista excepto cuando toque la flauta, que huirá de él.
 * Las Ratas camparán a sus anchas hasta que el flautista toque la flauta, en ese caso se dirigirán hacia el flautista manteniendo un comportamiento de bandada (Steering Behavior)
 
+## Controles
+El jugador puede mover al Flautista con las flechas direccionales (← ↑ ↓ →) y tocar la flauta manteniendo el espacio.  
+Tocar la flauta envía un mensaje a todos los oyentes para que alteren sus comportamientos
+
 ## Comportamientos
 
 * Arrive
