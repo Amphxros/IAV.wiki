@@ -4,7 +4,7 @@ El prototipo muestra una demo de comportamientos de movimiento:
 * El Perro tendrá un comportamiento de seguimiento (Arrive) al flautista excepto cuando toque la flauta, que huirá de él.
 * Las Ratas camparán a sus anchas hasta que el flautista toque la flauta, en ese caso se dirigirán hacia el flautista manteniendo un comportamiento de bandada ()
 
-***
 # Comportamientos
-Arrive
-Seek
+
+* Arrive
+* Seek
