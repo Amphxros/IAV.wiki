@@ -5,6 +5,6 @@ El prototipo muestra una demo de comportamientos de movimiento:
 * Las Ratas camparán a sus anchas hasta que el flautista toque la flauta, en ese caso se dirigirán hacia el flautista manteniendo un comportamiento de bandada ()
 
 ***
-> ### Comportamientos
+# Comportamientos
 Arrive
 Seek
