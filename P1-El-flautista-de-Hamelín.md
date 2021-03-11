@@ -16,7 +16,9 @@ Tocar la flauta envía un mensaje a todos los oyentes para que alteren sus compo
 
 * Seek: Busca la posición del objetivo y hace que el objeto se dirija a el con la mayor aceleración posible. La aceleración y velocidades máximas están limitadas para evitar tender a infinito con el tiempo. Un objetivo en movimiento puede dar resultado en una orbita alrededor del Objetivo.
 * Flee: Virtualmente idéntico al Seek pero siempre elige la dirección contraria al Objetivo
+![image](https://user-images.githubusercontent.com/18735746/110780382-ebd6de80-8264-11eb-928d-e2f63243dd7e.png)
 * Arrive: Añade un factor de deceleración respecto a un radio al objetivo para evitar la orbita alrededor.
+![image](https://user-images.githubusercontent.com/18735746/110780228-c2b64e00-8264-11eb-94aa-0856164e9200.png)
 
 
 ## Comportamientos Adicionales
