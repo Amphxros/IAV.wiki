@@ -9,9 +9,7 @@ Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 co
 El prototipo muestra una demo de comportamientos de IA de movimiento:
 
 * El Flautista de Hamelín contará con controles de dirección en manos del usuario y podrá tocar la flauta, que resultará en 2 comportamientos, el perro dejará de seguir al Flautista para huir de él, y las ratas comenzarán a seguirle.
-
 * El Perro tendrá un comportamiento de seguimiento (Arrive) al flautista excepto cuando toque la flauta, que huirá de él (Leave).
-
 * Las Ratas camparán a sus anchas hasta que el flautista toque la flauta, en ese caso se dirigirán hacia el flautista manteniendo un comportamiento de bandada (Steering Behavior) en torno a un puto medio (Boid) manteniendo una distancia para simular la cohesión
 
 ## Controles
@@ -29,3 +27,9 @@ Tocar la flauta envía un mensaje a todos los oyentes para que alteren sus compo
 ![imagen](https://user-images.githubusercontent.com/37513637/110984149-03988a80-836b-11eb-94bf-cae0a33fe838.png)
 
 ## Comportamientos Adicionales
+* La cámara sigue al jugador (following camera)
+* Contamos con Audio en el momento que tocamos la flauta (Audio Source que recibe mensajes)
+
+## Referencias
+* Para ello nuestra referencia ha sido puramente el libro de Ian Millington -- IA for Games 3rd Edition -- Chapter 3
+* Modelos obtenidos de[ la pagina de Kenney](https://www.kenney.nl/assets) 
