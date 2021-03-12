@@ -3,7 +3,7 @@
 ## Introduccion
 
 Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 compuesto por:
-|Amparo Rubio | Marcos Llinares | Alejandro | Liyuan Li |Jorge Zurdo Iquierdo|
+|Amparo Rubio Bellón | Marcos Llinares Montes | Alejandro Plázer Arnaz | Liyuan Li |Jorge Zurdo Izquierdo|
 |--|--|--|--|--|
 
 El prototipo muestra una demo de comportamientos de IA de movimiento:
