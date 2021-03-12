@@ -4,7 +4,7 @@ Este repositorio contiene todas las practicas agrupadas en diferentes proyectos,
 Está página contiene un resumen de las prácticas, para documentación detallada sobre el funcionamiento y su implementación abra la página lateral correspondiente.
 
 Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 compuesto por:
-|Amparo Rubio Bellón | Marcos Llinares Montes | Alejandro Plázer Arnaz | Liyuan Li |Jorge Zurdo Iquierdo|
+|Amparo Rubio Bellón | Marcos Llinares Montes | Alejandro Plázer Arnaz | Liyuan Li |Jorge Zurdo Izquierdo|
 |--|--|--|--|--|
 
 # P1 Flautista de Hamelin
