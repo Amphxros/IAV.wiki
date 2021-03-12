@@ -25,5 +25,7 @@ Tocar la flauta envía un mensaje a todos los oyentes para que alteren sus compo
 ![image](https://user-images.githubusercontent.com/18735746/110780687-3fe1c300-8265-11eb-97e6-ff766e668bc1.png)
 * Arrive: Añade un factor de deceleración respecto a un radio al objetivo para evitar la orbita alrededor.  
 ![image](https://user-images.githubusercontent.com/18735746/110780787-5e47be80-8265-11eb-8098-2e9e34995d9c.png)
+* Kinematic Wander: Mueve el agente en una dirección errática aleatoria cambiando su orientación y moviéndose a máxima velocidad
+![imagen](https://user-images.githubusercontent.com/37513637/110984149-03988a80-836b-11eb-94bf-cae0a33fe838.png)
 
 ## Comportamientos Adicionales
