@@ -3,3 +3,33 @@
 Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 compuesto por:
 |Amparo Rubio Bellón | Marcos Llinares Montes | Alejandro Plázer Arnaz | Liyuan Li |Jorge Zurdo Izquierdo|
 |--|--|--|--|--|
+
+El prototipo muestra la implementación del algoritmo de pathfinding conocido como A* (A-estrella o A-star)
+
+* Teseo contará con controles de dirección en manos del usuario y podrá usar el hilo de Ariadna, cuando el jugador mantenga pulsado el espacio Teseo activará su pathfinding hasta la salida representando el camino visualmente como si fuese el hilo.
+* El Minotauro merodeará por el laberinto de manera lenta hasta que Teseo cruce su línea de visión, en tal momento comenzará a perseguirlo a velocidad constante.
+* El laberinto cuenta con múltiples caminos abiertos que permiten al algoritmo demostrar que siempre elige el camino más corto hacia el objetivo.
+
+## Controles
+El Jugador puede mover a Teseo con las flechas direccionales (← ↑ ↓ →) y usar el hilo manteniendo el espacio.
+Al usar el Hilo el control pasa a ser automatizado por el juego usando A-Star y el Hilo se representa visualmente en el mapa cono un camino en blanco.
+
+## Algoritmo
+El algoritmo A-star una una técnica combinada de valores de nodos y heurística para hallar el camino más corto de la manera más eficiente.
+
+Definiendo los nodos como cada uno de los puntos a explorar que tiene un valor asignado con un coste diferente (Terrenos mas dificiles de traversar),
+el algoritmo busca la casilla más cercana a la que le cuesta menos desplazarse y que según su heurística es el más cercano.
+
+El coste es un valor asociado al nodo, sirve para diferencia.
+
+La Geometría Manhattan es una geometría que reemplaza la euclídea y nos permite calcular la distancia entre dos puntos expresado como el valor de sus coordenadas.
+Como no podemos usar el camino más corto (Verde) al no poder atravesar un camino que no existe, nos vemos forzados a usar cualquier otra opción (Rojo, Azul o Amarillo) con una distancia total idéntica (Todos los caminos tienen 6 desplazamientos verticales y 6 horizontales)
+![image](https://user-images.githubusercontent.com/18735746/113914108-6f8cd800-97dd-11eb-92db-8194a1eb986d.png)
+
+
+La heurística es un valor que define la distancia entre el agente y su meta, se usa como auxiliar para cuando tiene que elegir entre dos casillas con mismo coste para priorizar la solución más prometedora.
+El valor se corresponde al coste manhattan total de llegar a ese nodo
+
+![image](https://user-images.githubusercontent.com/18735746/113913694-e9709180-97dc-11eb-84c5-565e5087638b.png)
+
+A la hora de calcular el valor de un nodo sumaremos su heurística y su coste para hallar el valor total del nodo.
