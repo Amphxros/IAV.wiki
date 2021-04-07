@@ -39,4 +39,13 @@ Como podemos ver en el siguiente ejemple el algoritmo priorizará menores valore
 
 ![image](https://user-images.githubusercontent.com/18735746/113915767-774d7c00-97df-11eb-8de4-bb41006c0d3f.png)
 
+## Implementación
 
+
+## Referencias 
+
+Unity 2018 Artificial Intelligence Cookbook, Second Edition (Repositorio)
+https://github.com/PacktPublishing/Unity-2018-Artificial-Intelligence-Cookbook-Second-Edition
+
+A* Pathfinding (E01: algorithm explanation)
+https://www.youtube.com/watch?v=-L-WgKMFuhE
