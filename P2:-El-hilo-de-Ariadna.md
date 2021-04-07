@@ -27,9 +27,14 @@ Como no podemos usar el camino más corto (Verde) al no poder atravesar un camin
 ![image](https://user-images.githubusercontent.com/18735746/113914108-6f8cd800-97dd-11eb-92db-8194a1eb986d.png)
 
 
-La heurística es un valor que define la distancia entre el agente y su meta, se usa como auxiliar para cuando tiene que elegir entre dos casillas con mismo coste para priorizar la solución más prometedora.
-El valor se corresponde al coste manhattan total de llegar a ese nodo
+La Heurística es un valor que define la distancia entre el agente y su meta, se usa como auxiliar para cuando tiene que elegir entre dos casillas con mismo coste para priorizar la solución más prometedora. Su valor se corresponde al coste manhattan total de llegar a ese nodo.
+
+En este ejemplo el desplazamiento a un nodo en diagonal tiene un coste de 14 y en vertical u horizontal de 10. Si sumamos el coste de 14 del nodo superior izquierdo con su heurística de 38 obtenemos un valor total de 42 dejándonos este valor como el más prometedor de los cercanos.
 
 ![image](https://user-images.githubusercontent.com/18735746/113913694-e9709180-97dc-11eb-84c5-565e5087638b.png)
+
+Como podemos ver en el siguiente ejemple el algoritmo priorizará menores valores de heurística siempre que tenga que elegir entre nodos con valores totales iguales.
+
+![image](https://user-images.githubusercontent.com/18735746/113915767-774d7c00-97df-11eb-8de4-bb41006c0d3f.png)
 
 A la hora de calcular el valor de un nodo sumaremos su heurística y su coste para hallar el valor total del nodo.
