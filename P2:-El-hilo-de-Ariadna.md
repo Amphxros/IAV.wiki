@@ -40,7 +40,32 @@ Como podemos ver en el siguiente ejemple el algoritmo priorizará menores valore
 ![image](https://user-images.githubusercontent.com/18735746/113915767-774d7c00-97df-11eb-8de4-bb41006c0d3f.png)
 
 ## Implementación
+Para la implementacion del algoritmo tenemos varias clases:
 
+Vertex: Unidad mínima de representación en el laberinto, corresponde a cada uno de los puntos que forman el grafo.
+
+Edge: "Vertice" especial que se está observando en busca de la salida más corta
+
+Graph: Clase que maneja estos vértices y edges y que calcula mediante el algoritmo deseado el camino mas optimo(A star, Dijkstra...) y lo puede suavizar.
+
+GraphGrid: Implementa el propio laberinto leído mediante archivo
+
+BinaryHeap: Estructura que maneja estos Vertices
+
+Después para manejar a cada uno de los personajes contamos con la clase Minotauro que aprovecha este algoritmo buscando una meta aleatoria siempre y cuando no vea a Teseo.
+Teseo sin embargo, es controlado por el jugador, a menos que calcule el hilo que entonces seguira el camino automáticamente.
+
+## Pruebas
+Para probar esto hemos recurrido a una serie de archivos (mapa2.map para caminos rectos caso minimo,test1.map para un caso medio pero bastante basico y mapa3.map para un caso mas enreversado)
+
+### Caso mínimo
+![image](https://user-images.githubusercontent.com/37449976/114242544-5cb80600-998b-11eb-8e50-b6f05521bdf6.png)
+
+### Caso medio
+![image](https://user-images.githubusercontent.com/37449976/114242394-1d89b500-998b-11eb-9aa2-1c9b3142485a.png)
+
+### Caso mas enreversado
+![image](https://user-images.githubusercontent.com/37449976/114242636-86712d00-998b-11eb-969a-924f4a978670.png)
 
 ## Referencias 
 
