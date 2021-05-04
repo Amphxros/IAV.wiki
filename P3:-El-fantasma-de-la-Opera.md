@@ -4,3 +4,13 @@ Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 co
 |Amparo Rubio Bellón | Marcos Llinares Montes | Alejandro Plázer Arnaz | Liyuan Li |Jorge Zurdo Izquierdo|
 |--|--|--|--|--|
 
+Este proyecto muestra la implementación de una IA capaz de tomar decisiones mediante la implementación de arboles de comportamiento y maquinas de estado. Para ello se ha representado la obra del fantasma de la opera en forma de "videojuego".
+
+## Mecanicas y controles
+* **Movimiento [Flechas o WASD]:** moverá el vizconde por el mapa.
+* **Interactuar [E]:** interactuará con diferentes objetos, arreglando las lamparas o golpeando los instrumentos del fantasma.
+### Sistema de cámaras.
+Esta demo tiene una serie de cámaras que podemos cambiar con distintas teclas:
+- **Cam Jugador[P]**
+- **Cam Cantante[O]**
+- **Cam Fantasma[I]**
