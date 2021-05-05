@@ -23,10 +23,13 @@ El escenario se representa mediante un grafo donde se conectan las estancias tal
 ### Sistema de cámaras.
 Esta demo tiene una serie de cámaras que podemos cambiar con distintas teclas:
 - **Cam Jugador[P]**
-- **Cam Cantante[O]**
-- **Cam Fantasma[I]**
-- **Cam General[U]**
 ![image](https://user-images.githubusercontent.com/18735746/117212294-7453a480-adfa-11eb-96d5-b11627ca317f.png)
+- **Cam Cantante[O]**
+![image](https://user-images.githubusercontent.com/18735746/117212583-ce546a00-adfa-11eb-9956-564e2cfaa58b.png)
+- **Cam Fantasma[I]**
+![image](https://user-images.githubusercontent.com/18735746/117212684-ef1cbf80-adfa-11eb-8498-28293acdd9a4.png)
+- **Cam General[U]**
+![image](https://user-images.githubusercontent.com/18735746/117212516-bd0b5d80-adfa-11eb-896e-e356ebded62a.png)
 
 ## Implementación
 
