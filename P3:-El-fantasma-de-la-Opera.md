@@ -14,3 +14,6 @@ Esta demo tiene una serie de cámaras que podemos cambiar con distintas teclas:
 - **Cam Jugador[P]**
 - **Cam Cantante[O]**
 - **Cam Fantasma[I]**
+
+Esquema del teatro
+![imagen](https://user-images.githubusercontent.com/37513637/117190761-1ade7c00-ade0-11eb-9529-b41fea7cc8fb.png)
