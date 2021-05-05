@@ -26,6 +26,7 @@ Esta demo tiene una serie de cámaras que podemos cambiar con distintas teclas:
 - **Cam Cantante[O]**
 - **Cam Fantasma[I]**
 - **Cam General[U]**
+![image](https://user-images.githubusercontent.com/18735746/117212294-7453a480-adfa-11eb-96d5-b11627ca317f.png)
 
 ## Implementación
 
