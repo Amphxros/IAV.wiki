@@ -6,7 +6,8 @@ Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 co
 
 Este proyecto muestra la implementación de una IA capaz de tomar decisiones mediante la implementación de arboles de comportamiento y maquinas de estado. Para ello se ha representado la obra del fantasma de la opera en forma de "videojuego".
 ## Introduccion
-![imagen](https://user-images.githubusercontent.com/37513637/117190761-1ade7c00-ade0-11eb-9529-b41fea7cc8fb.png)
+![image](https://user-images.githubusercontent.com/18735746/117212182-4e2e0480-adfa-11eb-8660-8c55e7a517a8.png)
+
 Esquema del teatro
 
 El escenario se representa mediante un grafo donde se conectan las estancias tal y como se puede observar en la imagen donde se encuentran los personajes de nuestra obra:
