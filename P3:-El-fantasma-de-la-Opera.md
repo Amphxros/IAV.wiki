@@ -11,9 +11,9 @@ Esquema del teatro
 
 El escenario se representa mediante un grafo donde se conectan las estancias tal y como se puede observar en la imagen donde se encuentran los personajes de nuestra obra:
 
-- **El vizconde: **  Representa al jugador, se mueve con los controles
-- **La cantante: ** Es el personaje que nos toca salvar, sin embargo mientras tiene que hacer su trabajo, cantar en el escenario, cada X tiempo se tomará un descanso en las bambalinas y podrá ser secuestrada por el fantasma mientras no haya público mirando.
-- **El fantasma: ** Su principal objetivo será secuestrar a la cantante sin embargo para ello tendrá que espantar al público si ella está cantando
+- **El vizconde:**  Representa al jugador, se mueve con los controles
+- **La cantante:** Es el personaje que nos toca salvar, sin embargo mientras tiene que hacer su trabajo, cantar en el escenario, cada X tiempo se tomará un descanso en las bambalinas y podrá ser secuestrada por el fantasma mientras no haya público mirando.
+- **El fantasma:** Su principal objetivo será secuestrar a la cantante sin embargo para ello tendrá que espantar al público si ella está cantando
 
 ## Mecánicas y controles
 * **Movimiento [Flechas o WASD]:** moverá el vizconde por el mapa.
