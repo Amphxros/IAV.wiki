@@ -4,6 +4,8 @@ Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 co
 |Amparo Rubio Bellón | Marcos Llinares Montes | Alejandro Plázer Arnaz | Liyuan Li |Jorge Zurdo Izquierdo|
 |--|--|--|--|--|
 
+**Version de Unity: 2020.1.4**
+
 Este proyecto muestra la implementación de una IA capaz de tomar decisiones mediante la implementación de arboles de comportamiento y maquinas de estado. Para ello se ha representado la obra del fantasma de la opera en forma de "videojuego".
 ## Introduccion
 ![image](https://user-images.githubusercontent.com/18735746/117212182-4e2e0480-adfa-11eb-8660-8c55e7a517a8.png)
