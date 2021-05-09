@@ -47,10 +47,12 @@ Se mueve gracias al componente Avatar, proporcionado por el proyecto base. Adem�
 Se mueve gracias a la navMesh entre habitaciones mediante un árbol de comportamiento hecho en behaviour designer. Básicamente su objetivo principal es secuestrar a la cantante, para ello si esta se encuentra en el escenario tirará las lamparas del escenario para espantar al público y así raptarla. Sin embargo, en caso de que se encuentre en las bambalinas podrá secuestrarla directamente 
 
 
+![image](https://user-images.githubusercontent.com/37449976/117587866-459e3c80-b120-11eb-9f93-639a039c84a8.png)
 
 ### Cantante
 Se mueve gracias a la navMesh entre habitaciones mediante un árbol de comportamiento hecho en behaviour designer. Cuando la secuestran ella sigue al fantasma hasta su objetivo sin embargo si ve al vizconde esta le seguirá hasta reconocer su lugar de trabajo, en caso contrario, rotará entre cantar par el público y descansar en las bambalinas.
 
+![image](https://user-images.githubusercontent.com/37449976/117587832-1f789c80-b120-11eb-8aa5-d8354298e496.png)
 
 
 ### Público
