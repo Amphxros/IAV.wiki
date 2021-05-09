@@ -82,4 +82,9 @@ Finalmente, todas las barcas y atajos son controlados por un Manager que gestion
 ![imagen](https://user-images.githubusercontent.com/37513637/117562666-fc5ad800-b0a0-11eb-813a-402793edb480.png)
 
 ## Pruebas
+Primero de todo realizamos una serie de secuencias para probar funciones principales, tales como "el fantasma ve a la cantante" ya que era la base para poder secuestrarla. Después que este la buscara de forma aleatoria entre el teatro hasta que volviendo con el primer punto, la viera. Una vez teniendo en cuenta estos puntos pasamos a que el fantasma tirase las lamparas en caso de que la cantante no estuviera en las bambalinas. A continuación estuvimos en paralelo probando el sistema de barcas de modo que los personajes pudieran moverse, e sistema de cámaras y que el vizconde arreglase las lamparas, además de el comportamiento del público. Después continuamos con el secuestro de la cantante de modo que esta le siguiera una vez fuera secuestrada pudiera ser rescatada por el vizconde y traída de vuelta a su lugar de trabajo.
+
+## Referencias
+* Assets : [Kenney's page](https://www.kenney.nl/assets)
+* Tools: [Behaviour designer](https://assetstore.unity.com/packages/tools/visual-scripting/behavior-designer-behavior-trees-for-everyone-15277)
 
