@@ -5,6 +5,7 @@ Proyecto realizado por el grupo 10 de la asignatura de IAV del año 2020/2021 co
 |--|--|--|--|--|
 
 **Version de Unity: 2020.1.4**
+[Enlace al repositorio](https://github.com/amprubio/IAV-G10)
 
 Este proyecto muestra la implementación de una IA capaz de tomar decisiones mediante la implementación de arboles de comportamiento y maquinas de estado. Para ello se ha representado la obra del fantasma de la opera en forma de "videojuego".
 ## Introduccion
