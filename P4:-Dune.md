@@ -13,3 +13,6 @@ Este proyecto muestra la implementación de una IA que funcione como controlador
 
 # El controlador automático
 El controlador automático está implementado de la siguiente manera:
+* **Utilizando un Enum de posibles objetivos, controla las posiciones a las que puede ordenar a sus unidades que se muevan, sean objetivos enemigos, aliados o neutros.
+* **Utilizando un Enum de posibles movimientos, controla qué unidades, y cuántas de estas moverá en un determinado momento.
+* **Posee una interfaz simple que indica la cantidad de dinero que tiene el controlador en un determinado momento.
