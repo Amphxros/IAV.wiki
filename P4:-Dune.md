@@ -48,3 +48,10 @@ Para mover a las unidades, el controlador elige lugares del mapa de forma aleato
 * Torres, divididas en la más lejana y la más cercana
 
 Para elegir un objetivo, utiliza un método auxiliar ChooseObjective, que recibe una posición de origen de la unidad que se va a mover, y devuelve un objetivo en base a esta. Se puede especificar si la unidad se moverá a un tipo de objetivo específico, o si puede ser uno arbitrario (RandomObjective).
+
+
+## Mapa de influencia
+(Aunque no funciona, no sabemos la razón pero está implementado) Se compone de una grid de n*m puntos en los cuales se localizan todas las unidades, es decir todas las unidades tienen una coordenada dentro de esta grid a la cual se le aplica una influencia y esta es pasada a sus puntos vecinos de una forma muy similar al algoritmo de A* pero sin necesidad de buscar un objetivo y reduciendo poco a poco en cada iteracion su influencia al resto de puntos
+
+![image](https://user-images.githubusercontent.com/37449976/120860224-966d4d80-c585-11eb-85af-dcedbaab21a9.png)
+
